@@ -44,7 +44,7 @@ I like joining a problem early, talking to the people who have it, and staying w
 
 ## Technologies
 
-| | |
+| Area | What I use |
 | --- | --- |
 | **AI & Machine Learning** | AI agents, LLM APIs, agentic workflows, multi-agent systems, computer vision, TensorFlow, Keras, OpenCV |
 | **Backend** | Python (FastAPI, Flask), Java (Spring Boot), Node.js (JS/TS), C#, Elixir, REST, GraphQL |
