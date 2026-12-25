@@ -18,22 +18,31 @@ I like joining a problem early, talking to the people who have it, and staying w
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://interface.edgesimpy.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/edgesimpy-web.png" alt="Opening page of EdgeSimPy.WEB"></a>
+    <td width="50%" valign="top">
+      <a href="https://gestao.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/gestao-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/gestao.png" alt="Assistant of ARTA Gestão de Serviços"></picture></a>
+      <h3>ARTA Gestão de Serviços</h3>
+      <p>An AI agent that does the paperwork of small service companies. It turns notebook photos, voice messages and plain requests into priced records, checks the math, and leaves the final word to a person. Claude and Gemini can connect to it through MCP.</p>
+      <p><sub>Agentic AI · MCP · Gemini · FastAPI · PostgreSQL · Redis · React Native · TypeScript</sub></p>
+      <p><a href="https://gestao.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/ARTA.Gestao.Sys">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://interface.edgesimpy.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/edgesimpy-web-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/edgesimpy-web.png" alt="Opening page of EdgeSimPy.WEB"></picture></a>
       <h3>EdgeSimPy.WEB</h3>
       <p>A microservices platform for configuring, running, and visualizing Edge Computing simulations.</p>
       <p><sub>React · TypeScript · GraphQL · Node.js · FastAPI · PostgreSQL · Docker</sub></p>
       <p><a href="https://interface.edgesimpy.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/EdgeSimPy.WEB.Sys">Code</a></p>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://front.finances.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager.png" alt="Statement page of Finances Manager"></a>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://front.finances.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager.png" alt="Statement page of Finances Manager"></picture></a>
       <h3>Finances Manager</h3>
       <p>A web app to help you keep track of your income, expenses, and balance.</p>
       <p><sub>Java · Spring Boot · PostgreSQL · Redis · Angular</sub></p>
       <p><a href="https://front.finances.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/finances-backend">API</a> · <a href="https://github.com/ArielMAJ/finances-frontend">Website</a></p>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://gh-viz.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization.png" alt="Profile page of GitHub Visualization"></a>
+    <td width="50%" valign="top">
+      <a href="https://gh-viz.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization.png" alt="Profile page of GitHub Visualization"></picture></a>
       <h3>GitHub Visualization</h3>
       <p>Search for GitHub accounts and explore their repositories in charts.</p>
       <p><sub>Vue · TypeScript · FastAPI</sub></p>
