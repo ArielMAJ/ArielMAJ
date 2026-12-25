@@ -1,51 +1,70 @@
-# 👋 Hi, I'm Ariel Menezes
+# Hi, I'm Ariel Menezes 👋
 
-I’m a **MidLevel Software Engineer** at IBM, where I specialize in developing and maintaining enterprise-grade applications using Java, Spring Boot, React, and Node.js. My role involves creating scalable and efficient solutions that meet complex business needs. I am passionate about leveraging modern technologies and Agile practices to deliver high-quality software while fostering collaboration in cross-functional teams.
+**Software Engineer** and AI researcher with over five years of experience, taking **AI agents** and **backend systems** from requirements to production in banking and fintech. I also teach Computing at university and research multi-agent systems as a Computer Science Ph.D. student.
 
-## 💻 Technologies I Work With
+[![Website](https://img.shields.io/badge/Website-ariel.artadevs.tech-ea580c?style=for-the-badge)](https://ariel.artadevs.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ariel--menezes-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ariel-menezes/)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-404040?style=for-the-badge)](https://ariel.artadevs.tech/Ariel_Menezes_Resume.pdf)
 
-### Web Engineering (Back-end)
-- **Microservices architecture** for scalable systems;
-- **Diverse Web Frameworks**: Java (Springboot), Node.js, Python (FastAPI, Flask);
-- **Database design**: PostgreSQL, MongoDB;
-- Kafka/RabbitMQ, AWS, IBM Cloud, ArgoCD, Rancher, Docker/Podman, etc;
+## What I've done
 
-### Web Engineering (Front-end)
-- Currently building dynamic and interactive user interfaces with **React**;
-- I also have worked with **Vue** and **Angular** in the past;
-- Expertise in designing **responsive, high-performance web applications**;
+- 🤖 **~20% of support tickets** resolved by the AI agents I built at Solfácil, a fintech
+- ⚡ **Up to 900x faster** database queries at Certisign, cutting a page load from 120s to under 0.5s
+- 👥 **7 engineers** in the team I technically led at IBM, for a major Brazilian bank
 
-### Other Skills
-- Building **automation tools** with custom bots and AI;
-- Platform integrations via webhooks;
-- Proficiency in **Agile methodologies**: Scrum, Kanban;
+I like joining a problem early, talking to the people who have it, and staying with the solution until it runs reliably in production.
 
-## 🎓 Education
+## Projects
 
-### PhD in Computer Science *(2024 – 2027)*
-**Universidade Federal da Bahia**
-- Edge, Fog, and Cloud Computing;
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://interface.edgesimpy.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/edgesimpy-web.png" alt="Opening page of EdgeSimPy.WEB"></a>
+      <h3>EdgeSimPy.WEB</h3>
+      <p>A microservices platform for configuring, running, and visualizing Edge Computing simulations.</p>
+      <p><sub>React · TypeScript · GraphQL · Node.js · FastAPI · PostgreSQL · Docker</sub></p>
+      <p><a href="https://interface.edgesimpy.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/EdgeSimPy.WEB.Sys">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://front.finances.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager.png" alt="Statement page of Finances Manager"></a>
+      <h3>Finances Manager</h3>
+      <p>A web app to help you keep track of your income, expenses, and balance.</p>
+      <p><sub>Java · Spring Boot · PostgreSQL · Redis · Angular</sub></p>
+      <p><a href="https://front.finances.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/finances-backend">API</a> · <a href="https://github.com/ArielMAJ/finances-frontend">Website</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://gh-viz.artadevs.tech"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization.png" alt="Profile page of GitHub Visualization"></a>
+      <h3>GitHub Visualization</h3>
+      <p>Search for GitHub accounts and explore their repositories in charts.</p>
+      <p><sub>Vue · TypeScript · FastAPI</sub></p>
+      <p><a href="https://gh-viz.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/github-user-data-visualization">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-### Master's in Computer Science *(2021 – 2024)*
-**Universidade Federal da Bahia**
-- Advanced research in AI, ML, and Computer Vision;
-- Co-authored peer-reviewed publications in the Machine Learning field;
+## Technologies
 
-## 🌱 Currently Exploring
+| | |
+| --- | --- |
+| **AI & Machine Learning** | AI agents, LLM APIs, agentic workflows, multi-agent systems, computer vision, TensorFlow, Keras, OpenCV |
+| **Backend** | Python (FastAPI, Flask), Java (Spring Boot), Node.js (JS/TS), C#, Elixir, REST, GraphQL |
+| **Architecture** | Microservices, microfrontends, event-driven systems, Kafka, RabbitMQ, Google Pub/Sub, TDD |
+| **Databases** | PostgreSQL, MongoDB, Redis, MySQL, SQL Server, DynamoDB |
+| **Cloud & DevOps** | AWS, Google Cloud, IBM Cloud, OpenShift, Docker, Podman, Kubernetes, GitHub Actions, Jenkins, ArgoCD, Rancher |
+| **Frontend** | React, Vue, Angular |
 
-- Delving deeper into Design Patterns and Architecture for Web Engineering;
-- AI-powered solutions for distributed systems;
-- Innovations in the Edge-Fog-Cloud continuum;
+## Experience and education
 
-## 📫 Let's Connect!
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariel-menezes/)
-[![portfolio](https://img.shields.io/badge/portfolio-000?style=for-the-badge&logo=react&logoColor=white&color=blue)](https://ariel.artadevs.tech/)
-![](https://komarev.com/ghpvc/?username=ArielMAJ&style=for-the-badge)
+- **Software Engineer**, Certisign (Aug 2026 - present)
+- **Professor**, SENAI CIMATEC University (Feb 2024 - present)
+- **Software Engineer**, IBM (Jan 2025 - Aug 2026)
+- **Software Engineer**, Solfácil (May 2023 - Jan 2025)
+- **AI Researcher**, Federal University of Bahia (Mar 2021 - May 2023)
 
----
+🎓 **Ph.D. in Computer Science** (2024 - present) and **Master's in Computer Science** (2021 - 2024), Federal University of Bahia (UFBA)
 
-<div align="center">
-  <img height="130px" src="https://github-readme-stats-2yp3wzl04-arielmaj.vercel.app/api?username=ArielMAJ&show_icons=true&theme=dark&include_all_commits=true&count_private=true&rank_icon=percentile"/>
-  <img height="130px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArielMAJ&layout=compact&langs_count=10&theme=dark&hide=Jupyter%20Notebook"/>
-  <img height="130px" src="https://github-readme-streak-stats.herokuapp.com?user=ArielMAJ&theme=dark&ring=3722DD"/>
-</div>
+## Publications
+
+- **IGNIS: A Multi-Agent Orchestration Strategy for Latency-Sensitive Smart City Applications**, IEEE ISC2, 2026
+- [**Enhancing diagnostic accuracy of multiple myeloma through ML-driven analysis of hematological slides**](https://doi.org/10.1038/s41598-024-61420-9), Scientific Reports, 2024
+- [**Ethics of AI: Do the Face Detection Models Act with Prejudice?**](https://doi.org/10.1007/978-3-030-91699-2_7), BRACIS, 2021
