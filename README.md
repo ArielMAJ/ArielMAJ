@@ -55,7 +55,7 @@ I like joining a problem early, talking to the people who have it, and staying w
 
 | Area | What I use |
 | --- | --- |
-| **AI & Machine Learning** | AI agents, LLM APIs, agentic workflows, multi-agent systems, computer vision, TensorFlow, Keras, OpenCV |
+| **AI & Machine Learning** | Agentic AI, MCP, multi-agent systems, LLM APIs, tool calling, prompt & context engineering, LLM evals, LLM observability, guardrails, human-in-the-loop, multimodal AI, computer vision, TensorFlow, Keras, OpenCV |
 | **Backend** | Python (FastAPI, Flask), Java (Spring Boot), Node.js (JS/TS), C#, Elixir, REST, GraphQL |
 | **Architecture** | Microservices, microfrontends, event-driven systems, Kafka, RabbitMQ, Google Pub/Sub, TDD |
 | **Databases** | PostgreSQL, MongoDB, Redis, MySQL, SQL Server, DynamoDB |
