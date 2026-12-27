@@ -33,22 +33,6 @@ I like joining a problem early, talking to the people who have it, and staying w
       <p><a href="https://interface.edgesimpy.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/EdgeSimPy.WEB.Sys">Code</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://front.finances.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/finances-manager.png" alt="Statement page of Finances Manager"></picture></a>
-      <h3>Finances Manager</h3>
-      <p>A web app to help you keep track of your income, expenses, and balance.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL · Redis · Angular</sub></p>
-      <p><a href="https://front.finances.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/finances-backend">API</a> · <a href="https://github.com/ArielMAJ/finances-frontend">Website</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://gh-viz.artadevs.tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization-en-light.png"><img src="https://raw.githubusercontent.com/ArielMAJ/arielmaj.github.io/main/src/images/portfolio/github-visualization.png" alt="Profile page of GitHub Visualization"></picture></a>
-      <h3>GitHub Visualization</h3>
-      <p>Search for GitHub accounts and explore their repositories in charts.</p>
-      <p><sub>Vue · TypeScript · FastAPI</sub></p>
-      <p><a href="https://gh-viz.artadevs.tech">Open app</a> · <a href="https://github.com/ArielMAJ/github-user-data-visualization">Code</a></p>
-    </td>
-  </tr>
 </table>
 
 ## Technologies
